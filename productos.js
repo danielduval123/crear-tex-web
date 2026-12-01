@@ -6,6 +6,9 @@
   - categoria: debe coincidir con una de CATEGORIAS
   - foto:      ruta a una foto real (ej. "assets/productos/p01.jpg").
                Si se deja vacío, se muestra una ilustración de la prenda.
+  - fotos:     para VARIAS fotos usa una lista en lugar de "foto", ej.:
+               fotos: ["assets/productos/p01-1.jpg", "assets/productos/p01-2.jpg"]
+               Se pasan deslizando (celular) o con flechas, y se abren en grande al tocarlas.
   - icono:     ilustración que se usa cuando no hay foto
                (polo, camisa, chaleco, casaca, gorra, bolsa, mandil)
 */
