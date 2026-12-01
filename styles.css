@@ -1,0 +1,195 @@
+/* Paleta del Kit de Marca Crear-Tex */
+:root {
+  --navy: #0B1E45;
+  --navy-logo: #081C3E;   /* fondo exacto del logo, para que se funda */
+  --card: #142B5E;
+  --ice: #F4F6FA;
+  --white: #FFFFFF;
+  --accent: #3DA9FC;
+  --muted-dark: #A9B8D6;  /* texto secundario sobre azul */
+  --muted-light: #4A5B7D; /* texto secundario sobre claro */
+  --xmas: #E63946;
+  --wa: #25D366;
+  --radius: 20px;
+  --shadow: 0 10px 30px rgba(11, 30, 69, .12);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body {
+  margin: 0;
+  font-family: "Red Hat Display", system-ui, sans-serif;
+  font-weight: 500;
+  color: var(--white);
+  background: var(--navy);
+  line-height: 1.55;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+h1, h2, h3 { letter-spacing: -0.03em; line-height: 1.08; margin: 0 0 .5em; }
+h1 { font-size: clamp(2.3rem, 5.5vw, 4rem); font-weight: 900; }
+h2 { font-size: clamp(1.9rem, 4vw, 3rem); font-weight: 900; }
+h3 { font-size: 1.2rem; font-weight: 800; }
+em { font-style: normal; color: var(--accent); }
+
+.wrap { width: min(1160px, 100% - 32px); margin-inline: auto; }
+
+.tag {
+  font-family: "Red Hat Mono", monospace;
+  font-size: .8rem; letter-spacing: .17em; text-transform: uppercase;
+  color: var(--accent); margin: 0 0 1rem;
+}
+.tag--dark { color: var(--navy); }
+
+.pill {
+  display: inline-block;
+  font-family: "Red Hat Mono", monospace; text-transform: uppercase;
+  font-size: .75rem; letter-spacing: .14em;
+  padding: .4em .9em; border-radius: 999px;
+  background: var(--card); color: var(--white);
+}
+
+/* Botones */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5em;
+  padding: .85em 1.5em; border-radius: 999px;
+  font-weight: 800; text-decoration: none; border: 2px solid transparent;
+  transition: transform .15s, filter .15s;
+}
+.btn:hover { transform: translateY(-2px); filter: brightness(1.05); }
+.btn--sm { padding: .55em 1.1em; font-size: .95rem; }
+.btn--lg { padding: 1em 2em; font-size: 1.2rem; }
+.btn--block { width: 100%; }
+.btn--accent { background: var(--accent); color: var(--navy); }
+.btn--ghost { border-color: rgba(255,255,255,.4); color: var(--white); }
+.btn--navy { background: var(--navy); color: var(--white); }
+.btn--wa { background: var(--wa); color: #08361a; }
+
+/* Navegación */
+.nav {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(8, 28, 62, .96); backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.nav__inner { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+.nav__brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; font-weight: 800; letter-spacing: .18em; }
+.nav__brand img { width: 40px; height: 40px; object-fit: contain; }
+.nav__links { display: flex; align-items: center; gap: 1.6rem; }
+.nav__links a:not(.btn) { text-decoration: none; color: var(--muted-dark); font-weight: 600; }
+.nav__links a:not(.btn):hover { color: var(--white); }
+.nav__toggle { display: none; background: none; border: 0; color: var(--white); font-size: 1.6rem; cursor: pointer; }
+
+/* Hero */
+.hero { background: var(--navy-logo); padding: clamp(3rem, 8vw, 6rem) 0; }
+.hero__grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 3rem; align-items: center; }
+.hero__lead { color: var(--muted-dark); font-size: 1.15rem; max-width: 34em; }
+.hero__cta { display: flex; flex-wrap: wrap; gap: .8rem; margin: 2rem 0; }
+.hero__facts { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 2rem; }
+.hero__facts strong { display: block; font-size: 2.2rem; font-weight: 900; letter-spacing: -.03em; color: var(--accent); }
+.hero__facts span { font-family: "Red Hat Mono", monospace; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted-dark); }
+.hero__logo img { width: 100%; max-width: 520px; margin-inline: auto; }
+
+/* Rubros */
+.rubros { background: var(--card); padding: 1.1rem 0; }
+.rubros__inner { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+.rubros__label { font-weight: 800; margin-right: .4rem; }
+.rubros .pill { background: var(--navy); }
+
+/* Secciones */
+.section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
+.section--light { background: var(--ice); color: var(--navy); }
+.section__lead { color: var(--muted-light); font-size: 1.1rem; max-width: 40em; margin-bottom: 2rem; }
+
+/* Filtros */
+.filters { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 2rem; }
+.filter {
+  font: inherit; font-weight: 700; cursor: pointer;
+  padding: .55em 1.1em; border-radius: 999px;
+  border: 2px solid var(--navy); background: transparent; color: var(--navy);
+}
+.filter.is-active, .filter:hover { background: var(--navy); color: var(--white); }
+
+/* Tarjetas de producto */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1.4rem; }
+.card { background: var(--white); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+.card__media { position: relative; aspect-ratio: 4 / 3; background: linear-gradient(160deg, #e7ecf5, #d7dfee); display: grid; place-items: center; }
+.card__media img { width: 100%; height: 100%; object-fit: cover; }
+.card__icon { width: 55%; fill: var(--navy); stroke: var(--navy); stroke-width: 0; }
+.card__icon .d { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.card__icon .f { fill: var(--accent); }
+.pill--code { position: absolute; top: 14px; left: 14px; background: var(--navy); }
+.card__body { padding: 1.3rem; display: flex; flex-direction: column; flex: 1; }
+.card__body p { color: var(--muted-light); margin: 0 0 1.2rem; flex: 1; }
+.card__cat { font-family: "Red Hat Mono", monospace; font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted-light); margin-bottom: .4rem; }
+.card--xmas .card__media { background: linear-gradient(160deg, #fbe3e5, #f4c9cd); }
+.card--xmas .card__icon { fill: var(--xmas); }
+.card--xmas .card__icon .d { stroke: var(--white); }
+.card--xmas .pill--code { background: var(--xmas); }
+
+/* Quiénes somos */
+.about { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+.about p { color: var(--muted-dark); font-size: 1.08rem; }
+.about strong { color: var(--white); }
+.about__quote { font-size: 1.5rem !important; font-weight: 900; letter-spacing: -.03em; color: var(--accent) !important; }
+.values { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.value { background: var(--card); border-radius: var(--radius); padding: 1.4rem; }
+.value h3 { color: var(--accent); }
+.value p { margin: 0; font-size: .98rem; }
+
+/* Pasos */
+.steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+.steps li { background: var(--white); border-radius: var(--radius); padding: 1.8rem; box-shadow: var(--shadow); }
+.steps__n { font-family: "Red Hat Mono", monospace; font-size: 2rem; color: var(--accent); display: block; margin-bottom: .6rem; }
+.steps p { color: var(--muted-light); margin: 0; }
+
+/* Reseñas */
+.reviews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+.review { margin: 0; background: var(--card); border-radius: var(--radius); padding: 1.8rem; display: flex; flex-direction: column; }
+.review__stars { color: var(--accent); letter-spacing: .2em; margin-bottom: 1rem; }
+.review blockquote { margin: 0 0 1.4rem; font-size: 1.05rem; flex: 1; }
+.review figcaption strong { display: block; }
+.review figcaption span { font-family: "Red Hat Mono", monospace; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted-dark); }
+
+/* CTA */
+.cta { background: var(--accent); color: var(--navy); padding: clamp(3.5rem, 8vw, 5rem) 0; text-align: center; }
+.cta p { font-size: 1.2rem; font-weight: 600; margin: 0 0 1.8rem; }
+
+/* Footer */
+.footer { background: var(--navy-logo); padding: 3rem 0; }
+.footer__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2rem; }
+.footer__logo { width: 260px; }
+.footer__info p { margin: .3rem 0; color: var(--muted-dark); }
+.footer__info strong { color: var(--white); }
+.footer__copy { font-size: .85rem; margin-top: 1rem !important; }
+
+/* Botón flotante de WhatsApp */
+.wa-float {
+  position: fixed; right: 20px; bottom: 20px; z-index: 60;
+  width: 60px; height: 60px; border-radius: 50%;
+  background: var(--wa); color: var(--white);
+  display: grid; place-items: center;
+  box-shadow: 0 8px 24px rgba(0,0,0,.3);
+  transition: transform .15s;
+}
+.wa-float:hover { transform: scale(1.08); }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero__grid, .about { grid-template-columns: 1fr; }
+  .hero__logo { order: -1; }
+  .hero__logo img { max-width: 320px; }
+  .steps, .reviews { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .nav__toggle { display: block; }
+  .nav__links {
+    display: none; position: absolute; top: 68px; left: 0; right: 0;
+    flex-direction: column; align-items: stretch; gap: 0;
+    background: var(--navy-logo); padding: .5rem 16px 1rem;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+  }
+  .nav__links.is-open { display: flex; }
+  .nav__links a:not(.btn) { padding: .8rem 0; }
+  .nav__links .btn { margin-top: .5rem; }
+  .values { grid-template-columns: 1fr; }
+}

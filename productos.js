@@ -1,0 +1,48 @@
+/*
+  CATÁLOGO DE CREAR-TEX
+  ---------------------
+  Para agregar, quitar o editar productos solo modifica esta lista.
+  - codigo:    el código que el cliente usa para pedir (aparece en la píldora)
+  - categoria: debe coincidir con una de CATEGORIAS
+  - foto:      ruta a una foto real (ej. "assets/productos/p01.jpg").
+               Si se deja vacío, se muestra una ilustración de la prenda.
+  - icono:     ilustración que se usa cuando no hay foto
+               (polo, camisa, chaleco, casaca, gorra, bolsa, mandil)
+*/
+
+const WHATSAPP = "51980852515"; // 51 = Perú + 980 852 515
+
+const CATEGORIAS = [
+  "Todos",
+  "Polos",
+  "Camisas",
+  "Chalecos",
+  "Casacas",
+  "Gorras",
+  "Merch y eventos",
+  "Navidad 2026"
+];
+
+const PRODUCTOS = [
+  { codigo: "P01", categoria: "Polos", nombre: "Polo pique con cuello", detalle: "Bordado del logo en pecho. Ideal para oficinas, inmobiliarias y ventas.", icono: "polo", foto: "" },
+  { codigo: "P02", categoria: "Polos", nombre: "Polo cuello redondo", detalle: "Estampado o bordado. Para equipos de atención, eventos y promociones.", icono: "polo", foto: "" },
+  { codigo: "P03", categoria: "Polos", nombre: "Polo deportivo dry-fit", detalle: "Tela que respira. Perfecto para gimnasios y colegios.", icono: "polo", foto: "" },
+
+  { codigo: "C01", categoria: "Camisas", nombre: "Camisa oxford manga larga", detalle: "Bordado en pecho. Look corporativo para recepción y gerencia.", icono: "camisa", foto: "" },
+  { codigo: "C02", categoria: "Camisas", nombre: "Camisa drill de trabajo", detalle: "Resistente para ferreterías, talleres y campo.", icono: "camisa", foto: "" },
+
+  { codigo: "V01", categoria: "Chalecos", nombre: "Chaleco corporativo", detalle: "Bordado en pecho y espalda. Para ventas, eventos y personal de campo.", icono: "chaleco", foto: "" },
+  { codigo: "V02", categoria: "Chalecos", nombre: "Chaleco multibolsillo", detalle: "Práctico y resistente, con tu marca bien visible.", icono: "chaleco", foto: "" },
+
+  { codigo: "K01", categoria: "Casacas", nombre: "Casaca cortavientos", detalle: "Ligera e impermeable, con logo bordado.", icono: "casaca", foto: "" },
+  { codigo: "K02", categoria: "Casacas", nombre: "Casaca polar", detalle: "Abriga sin pesar. Para temporada de frío y personal de turno.", icono: "casaca", foto: "" },
+
+  { codigo: "G01", categoria: "Gorras", nombre: "Gorra drill bordada", detalle: "Clásica de 6 paneles con logo bordado al frente.", icono: "gorra", foto: "" },
+  { codigo: "G02", categoria: "Gorras", nombre: "Gorra trucker", detalle: "Frente bordado y malla trasera. Para cafeterías, eventos y merch.", icono: "gorra", foto: "" },
+
+  { codigo: "M01", categoria: "Merch y eventos", nombre: "Tote bag personalizada", detalle: "Bolsa de tela estampada para tu marca, ferias y regalos.", icono: "bolsa", foto: "" },
+  { codigo: "M02", categoria: "Merch y eventos", nombre: "Mandil con logo", detalle: "Para restaurantes, cafeterías y cocina.", icono: "mandil", foto: "" },
+  { codigo: "M03", categoria: "Merch y eventos", nombre: "Polos para eventos", detalle: "Estampados para lanzamientos, corridas y activaciones de marca.", icono: "polo", foto: "" },
+
+  { codigo: "N01", categoria: "Navidad 2026", nombre: "Polos navideños estampados", detalle: "Colección Navideña 2026. Desde 3 unidades por diseño, entrega en 2 a 3 días. Pedidos hasta el 20 de diciembre.", icono: "polo", foto: "", navidad: true }
+];

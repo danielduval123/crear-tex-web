@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crear-Tex | Uniformes bordados y estampados para tu empresa</title>
+  <meta name="description" content="Crear-Tex confecciona uniformes bordados y estampados para empresas y merch personalizado para marcas y eventos. Desde 6 unidades, entrega en máximo 4 días. Cotiza por WhatsApp.">
+  <link rel="icon" href="assets/monograma.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700;800;900&family=Red+Hat+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="wrap nav__inner">
+    <a href="#top" class="nav__brand" aria-label="Crear-Tex, inicio">
+      <img src="assets/monograma.png" alt="" width="40" height="40">
+      <span>CREAR-TEX</span>
+    </a>
+    <button class="nav__toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="nav__links">
+      <a href="#productos">Productos</a>
+      <a href="#nosotros">Quiénes somos</a>
+      <a href="#como-pedir">Cómo pedir</a>
+      <a href="#resenas">Reseñas</a>
+      <a class="btn btn--accent btn--sm js-wa" data-msg="Hola Crear-Tex, quiero cotizar uniformes para mi empresa." href="#">Cotizar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <p class="tag">● Uniformes · Bordado · Estampado</p>
+        <h1>No necesitas 100 uniformes para verte como una <em>gran empresa.</em></h1>
+        <p class="hero__lead">Confeccionamos uniformes bordados y estampados para empresas, y merch personalizado para marcas y eventos. Ves cómo queda antes de pagar.</p>
+        <div class="hero__cta">
+          <a class="btn btn--accent js-wa" data-msg="Hola Crear-Tex, quiero cotizar uniformes para mi empresa." href="#">Cotizar por WhatsApp</a>
+          <a class="btn btn--ghost" href="#productos">Ver productos</a>
+        </div>
+        <ul class="hero__facts">
+          <li><strong>6</strong><span>unidades mínimo</span></li>
+          <li><strong>4</strong><span>días máximo de entrega</span></li>
+          <li><strong>100%</strong><span>personalizado</span></li>
+        </ul>
+      </div>
+      <div class="hero__logo">
+        <img src="assets/logo-completo.png" alt="Logo Crear-Tex, fabricación personalizada">
+      </div>
+    </div>
+  </section>
+
+  <!-- RUBROS -->
+  <section class="rubros" aria-label="Rubros que atendemos">
+    <div class="wrap rubros__inner">
+      <span class="rubros__label">Vestimos a</span>
+      <span class="pill">Inmobiliarias</span><span class="pill">Restaurantes</span><span class="pill">Cafeterías</span><span class="pill">Gimnasios</span><span class="pill">Ferreterías</span><span class="pill">Colegios</span><span class="pill">Hoteles</span>
+    </div>
+  </section>
+
+  <!-- PRODUCTOS -->
+  <section class="section section--light" id="productos">
+    <div class="wrap">
+      <p class="tag tag--dark">● 01 · Lo que confeccionamos</p>
+      <h2>Productos</h2>
+      <p class="section__lead">Elige una categoría y pide por código. Todos se personalizan con el logo de tu negocio, en bordado o estampado.</p>
+      <div class="filters" role="tablist" aria-label="Categorías"></div>
+      <div class="grid" id="product-grid"></div>
+    </div>
+  </section>
+
+  <!-- QUIENES SOMOS -->
+  <section class="section" id="nosotros">
+    <div class="wrap about">
+      <div>
+        <p class="tag">● 02 · Quiénes somos</p>
+        <h2>El aliado del pequeño negocio que quiere verse profesional.</h2>
+        <p>En <strong>Crear-Tex</strong> ayudamos a que tu negocio pase de verse informal a verse profesional, con una identidad visual propia en cada prenda.</p>
+        <p>Desde Trujillo trabajamos con una red de talleres especializados y producción propia de polos: compramos la tela, cortamos, coordinamos la costura y empacamos cada pedido. Así resolvemos en un solo lugar pedidos de varias prendas, con atención directa de principio a fin.</p>
+        <p class="about__quote">“Pedido pequeño ≠ calidad pequeña.”</p>
+      </div>
+      <div class="values">
+        <article class="value">
+          <h3>Atención directa</h3>
+          <p>Hablas con nosotros, no con un intermediario. Te contestamos rápido y te explicamos claro.</p>
+        </article>
+        <article class="value">
+          <h3>Entregas rápidas</h3>
+          <p>Tu equipo uniformado en máximo 4 días desde que apruebas el diseño.</p>
+        </article>
+        <article class="value">
+          <h3>Pedidos mínimos bajos</h3>
+          <p>Desde 6 unidades por modelo. Sin mínimos imposibles.</p>
+        </article>
+        <article class="value">
+          <h3>Ves antes de pagar</h3>
+          <p>Te enviamos la simulación de tu prenda con tu logo antes de producir.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO PEDIR -->
+  <section class="section section--light" id="como-pedir">
+    <div class="wrap">
+      <p class="tag tag--dark">● 03 · Cómo pedir</p>
+      <h2>Tu pedido en 3 pasos</h2>
+      <ol class="steps">
+        <li><span class="steps__n">01</span><h3>Escríbenos</h3><p>Mándanos por WhatsApp el código de la prenda, la cantidad y tu logo.</p></li>
+        <li><span class="steps__n">02</span><h3>Aprueba tu diseño</h3><p>Te enviamos la cotización y la simulación de cómo queda. Ajustamos hasta que te guste.</p></li>
+        <li><span class="steps__n">03</span><h3>Recibe tu pedido</h3><p>Producimos y entregamos en máximo 4 días, listo para que tu equipo lo use.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- RESEÑAS -->
+  <!-- IMPORTANTE: estas reseñas son EJEMPLOS de formato. Reemplázalas por reseñas reales
+       de tus clientes (con su permiso) antes de publicar la página. -->
+  <section class="section" id="resenas">
+    <div class="wrap">
+      <p class="tag">● 04 · Reseñas</p>
+      <h2>Lo que dicen nuestros clientes</h2>
+      <div class="reviews">
+        <figure class="review">
+          <div class="review__stars" aria-label="5 de 5 estrellas">★★★★★</div>
+          <blockquote>“Pedimos 8 polos bordados para el equipo de ventas y llegaron en 3 días. Ahora en las visitas a los departamentos nos vemos como una inmobiliaria grande.”</blockquote>
+          <figcaption><strong>Nombre del cliente</strong><span>Inmobiliaria · Trujillo</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="review__stars" aria-label="5 de 5 estrellas">★★★★★</div>
+          <blockquote>“Nos mandaron la simulación con nuestro logo antes de pagar. Las gorras y mandiles quedaron chévere, y el bordado se ve muy bien.”</blockquote>
+          <figcaption><strong>Nombre del cliente</strong><span>Cafetería · Trujillo</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="review__stars" aria-label="5 de 5 estrellas">★★★★★</div>
+          <blockquote>“Buscábamos pocas unidades y en otros lados nos pedían 50 como mínimo. Con Crear-Tex pedimos 6 casacas y la atención fue directa por WhatsApp.”</blockquote>
+          <figcaption><strong>Nombre del cliente</strong><span>Gimnasio · Lima</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta">
+    <div class="wrap cta__inner">
+      <h2>¿Listo para uniformar a tu equipo?</h2>
+      <p>Escríbenos y te cotizamos al toque.</p>
+      <a class="btn btn--navy btn--lg js-wa" data-msg="Hola Crear-Tex, quiero cotizar uniformes para mi empresa." href="#">WhatsApp 980 852 515</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <img src="assets/logo-completo.png" alt="Crear-Tex, fabricación personalizada" class="footer__logo">
+    <div class="footer__info">
+      <p><strong>WhatsApp:</strong> <a class="js-wa" data-msg="Hola Crear-Tex, tengo una consulta." href="#">980 852 515</a></p>
+      <p><strong>Instagram:</strong> <a href="https://www.instagram.com/creartexperu/" target="_blank" rel="noopener">@creartexperu</a></p>
+      <p class="footer__copy">© <span id="year"></span> Crear-Tex · Inversiones y Confecciones Echevarria SAC</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<a class="wa-float js-wa" data-msg="Hola Crear-Tex, quiero cotizar uniformes para mi empresa." href="#" aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2.1 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.7l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.3-1.8-1.9-3.9-1.9-6C5 10 9.9 5.2 16 5.2S27 10 27 15.8s-4.9 10.6-11 10.6zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.6-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+<script src="productos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
