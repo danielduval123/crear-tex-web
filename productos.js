@@ -34,11 +34,11 @@ const PRODUCTOS = [
   { codigo: "C01", categoria: "Camisas", nombre: "Camisa oxford manga larga", detalle: "Bordado en pecho. Look corporativo para recepción y gerencia.", icono: "camisa", fotos: ["assets/productos/c01-1-celeste.jpg", "assets/productos/c01-2-blanca.jpg", "assets/productos/c01-3-gris.jpg"] },
   { codigo: "C02", categoria: "Camisas", nombre: "Camisa drill de trabajo", detalle: "Drill resistente con cintas reflectivas. Para ferreterías, talleres, obra y campo.", icono: "camisa", fotos: ["assets/productos/c02-1-azul.jpg", "assets/productos/c02-2-naranja.jpg"] },
 
-  { codigo: "V01", categoria: "Chalecos", nombre: "Chaleco corporativo", detalle: "Bordado en pecho y espalda. Para ventas, eventos y personal de campo.", icono: "chaleco", foto: "" },
-  { codigo: "V02", categoria: "Chalecos", nombre: "Chaleco multibolsillo", detalle: "Práctico y resistente, con tu marca bien visible.", icono: "chaleco", foto: "" },
+  { codigo: "V01", categoria: "Chalecos", nombre: "Chaleco corporativo", detalle: "Acolchado, con logo bordado en pecho y espalda. Para ventas, eventos y personal de campo.", icono: "chaleco", foto: "assets/productos/v01-1-negro.jpg" },
+  { codigo: "V02", categoria: "Chalecos", nombre: "Chaleco multibolsillo", detalle: "Práctico y resistente, con tu marca bien visible.", icono: "chaleco", foto: "assets/productos/v02-1-azul.jpg" },
 
-  { codigo: "K01", categoria: "Casacas", nombre: "Casaca cortavientos", detalle: "Ligera e impermeable, con logo bordado.", icono: "casaca", foto: "" },
-  { codigo: "K02", categoria: "Casacas", nombre: "Casaca polar", detalle: "Abriga sin pesar. Para temporada de frío y personal de turno.", icono: "casaca", foto: "" },
+  { codigo: "K01", categoria: "Casacas", nombre: "Casaca cortavientos", detalle: "Ligera e impermeable, con logo bordado.", icono: "casaca", foto: "assets/productos/k01-1-azul.jpg" },
+  { codigo: "K02", categoria: "Casacas", nombre: "Casaca polar", detalle: "Abriga sin pesar. Para temporada de frío y personal de turno.", icono: "casaca", foto: "assets/productos/k02-1-gris.jpg" },
 
   { codigo: "G01", categoria: "Gorras", nombre: "Gorra drill bordada", detalle: "Clásica de 6 paneles con logo bordado al frente.", icono: "gorra", foto: "" },
   { codigo: "G02", categoria: "Gorras", nombre: "Gorra trucker", detalle: "Frente bordado y malla trasera. Para cafeterías, eventos y merch.", icono: "gorra", foto: "" },
