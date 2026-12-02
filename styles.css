@@ -226,3 +226,14 @@ em { font-style: normal; color: var(--accent); }
   .nav__links .btn { margin-top: .5rem; }
   .values { grid-template-columns: 1fr; }
 }
+
+/* Clientes */
+.clients { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 1rem; }
+.client {
+  margin: 0; background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow);
+  aspect-ratio: 3 / 2; display: grid; place-items: center; padding: 1.2rem;
+}
+.client img { max-width: 100%; max-height: 100%; object-fit: contain; filter: grayscale(1); opacity: .75; transition: filter .2s, opacity .2s; }
+.client:hover img { filter: none; opacity: 1; }
+@media (hover: none) { .client img { filter: none; opacity: 1; } }
+@media (max-width: 480px) { .clients { grid-template-columns: repeat(2, 1fr); } }

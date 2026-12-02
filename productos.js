@@ -27,7 +27,7 @@ const CATEGORIAS = [
 ];
 
 const PRODUCTOS = [
-  { codigo: "P01", categoria: "Polos", nombre: "Polo pique con cuello", detalle: "Bordado del logo en pecho. Ideal para oficinas, inmobiliarias y ventas.", icono: "polo", fotos: ["assets/productos/p01-1-azul.jpg", "assets/productos/p01-2-amarillo.jpg", "assets/productos/p01-3-blanco-dama.jpg", "assets/productos/p01-4-negro-verde.jpg", "assets/productos/p01-5-verde-lima.jpg", "assets/productos/p01-6-celeste.jpg", "assets/productos/p01-7-blanco-rayas.jpg", "assets/productos/p01-8-blanco-menta.jpg"] },
+  { codigo: "P01", categoria: "Polos", nombre: "Polo pique con cuello", detalle: "Bordado del logo en pecho. Ideal para oficinas, inmobiliarias y ventas.", icono: "polo", fotos: ["assets/productos/p01-1-azul.jpg", "assets/productos/p01-2-amarillo.jpg", "assets/productos/p01-3-blanco-dama.jpg", "assets/productos/p01-4-negro-verde.jpg", "assets/productos/p01-5-verde-lima.jpg", "assets/productos/p01-6-celeste.jpg", "assets/productos/p01-7-blanco-rayas.jpg", "assets/productos/p01-8-blanco-menta.jpg", "assets/productos/p01-9-blanco-manga-larga.jpg"] },
   { codigo: "P02", categoria: "Polos", nombre: "Polo cuello redondo", detalle: "Estampado o bordado. Para equipos de atención, eventos y promociones.", icono: "polo", fotos: ["assets/productos/p02-1-blanco.jpg", "assets/productos/p02-2-colores.jpg"] },
   { codigo: "P03", categoria: "Polos", nombre: "Polo deportivo dry-fit", detalle: "Tela que respira. Perfecto para gimnasios y colegios.", icono: "polo", fotos: ["assets/productos/p03-1-azul.jpg", "assets/productos/p03-2-crema.jpg", "assets/productos/p03-3-conjunto.jpg"] },
 
@@ -48,4 +48,16 @@ const PRODUCTOS = [
   { codigo: "M03", categoria: "Merch y eventos", nombre: "Polos para eventos", detalle: "Estampados para lanzamientos, corridas y activaciones de marca.", icono: "polo", foto: "" },
 
   { codigo: "N01", categoria: "Navidad 2026", nombre: "Polos navideños estampados", detalle: "Colección Navideña 2026. Desde 3 unidades por diseño, entrega en 2 a 3 días. Pedidos hasta el 20 de diciembre.", icono: "polo", foto: "", navidad: true }
+];
+
+/*
+  EMPRESAS QUE CONFIARON EN CREAR-TEX
+  -----------------------------------
+  Guarda cada logo en assets/clientes/ (PNG con fondo transparente o SVG se ven mejor)
+  y agrega una línea por empresa. Pide permiso al cliente antes de mostrar su logo.
+  Mientras esta lista esté vacía, la sección no aparece en la página.
+  Ejemplo:
+    { nombre: "Inmobiliaria Ejemplo", logo: "assets/clientes/inmobiliaria-ejemplo.png" },
+*/
+const CLIENTES = [
 ];

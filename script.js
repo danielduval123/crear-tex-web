@@ -159,6 +159,17 @@ links.addEventListener("click", function (e) {
 });
 
 document.getElementById("year").textContent = new Date().getFullYear();
+// Logos de clientes (la sección se muestra solo si hay logos)
+function renderClients() {
+  if (typeof CLIENTES === "undefined" || !CLIENTES.length) return;
+  document.getElementById("client-grid").innerHTML = CLIENTES.map(function (c) {
+    return '<figure class="client" title="' + c.nombre + '"><img src="' + c.logo + '" alt="' + c.nombre + '" loading="lazy"></figure>';
+  }).join("");
+  document.getElementById("clientes").hidden = false;
+  document.querySelectorAll(".js-clientes-link").forEach(function (a) { a.hidden = false; });
+}
+
 renderFilters();
 renderProducts("Todos");
+renderClients();
 wireWhatsApp(document);
