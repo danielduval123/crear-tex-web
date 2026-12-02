@@ -27,7 +27,7 @@ const CATEGORIAS = [
 ];
 
 const PRODUCTOS = [
-  { codigo: "P01", categoria: "Polos", nombre: "Polo pique con cuello", detalle: "Bordado del logo en pecho. Ideal para oficinas, inmobiliarias y ventas.", icono: "polo", fotos: ["assets/productos/p01-1-azul.jpg", "assets/productos/p01-2-negro.jpg", "assets/productos/p01-3-blanco.jpg"] },
+  { codigo: "P01", categoria: "Polos", nombre: "Polo pique con cuello", detalle: "Bordado del logo en pecho. Ideal para oficinas, inmobiliarias y ventas.", icono: "polo", fotos: ["assets/productos/p01-1-azul.jpg", "assets/productos/p01-2-amarillo.jpg", "assets/productos/p01-3-blanco-dama.jpg", "assets/productos/p01-4-negro-verde.jpg", "assets/productos/p01-5-verde-lima.jpg", "assets/productos/p01-6-celeste.jpg", "assets/productos/p01-7-blanco-rayas.jpg", "assets/productos/p01-8-blanco-menta.jpg"] },
   { codigo: "P02", categoria: "Polos", nombre: "Polo cuello redondo", detalle: "Estampado o bordado. Para equipos de atención, eventos y promociones.", icono: "polo", fotos: ["assets/productos/p02-1-blanco.jpg", "assets/productos/p02-2-colores.jpg"] },
   { codigo: "P03", categoria: "Polos", nombre: "Polo deportivo dry-fit", detalle: "Tela que respira. Perfecto para gimnasios y colegios.", icono: "polo", fotos: ["assets/productos/p03-1-azul.jpg", "assets/productos/p03-2-crema.jpg", "assets/productos/p03-3-conjunto.jpg"] },
 
