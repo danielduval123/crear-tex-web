@@ -31,8 +31,8 @@ const PRODUCTOS = [
   { codigo: "P02", categoria: "Polos", nombre: "Polo cuello redondo", detalle: "Estampado o bordado. Para equipos de atención, eventos y promociones.", icono: "polo", fotos: ["assets/productos/p02-1-blanco.jpg", "assets/productos/p02-2-colores.jpg"] },
   { codigo: "P03", categoria: "Polos", nombre: "Polo deportivo dry-fit", detalle: "Tela que respira. Perfecto para gimnasios y colegios.", icono: "polo", fotos: ["assets/productos/p03-1-azul.jpg", "assets/productos/p03-2-crema.jpg", "assets/productos/p03-3-conjunto.jpg"] },
 
-  { codigo: "C01", categoria: "Camisas", nombre: "Camisa oxford manga larga", detalle: "Bordado en pecho. Look corporativo para recepción y gerencia.", icono: "camisa", foto: "" },
-  { codigo: "C02", categoria: "Camisas", nombre: "Camisa drill de trabajo", detalle: "Resistente para ferreterías, talleres y campo.", icono: "camisa", foto: "" },
+  { codigo: "C01", categoria: "Camisas", nombre: "Camisa oxford manga larga", detalle: "Bordado en pecho. Look corporativo para recepción y gerencia.", icono: "camisa", fotos: ["assets/productos/c01-1-celeste.jpg", "assets/productos/c01-2-blanca.jpg", "assets/productos/c01-3-gris.jpg"] },
+  { codigo: "C02", categoria: "Camisas", nombre: "Camisa drill de trabajo", detalle: "Drill resistente con cintas reflectivas. Para ferreterías, talleres, obra y campo.", icono: "camisa", fotos: ["assets/productos/c02-1-azul.jpg", "assets/productos/c02-2-naranja.jpg"] },
 
   { codigo: "V01", categoria: "Chalecos", nombre: "Chaleco corporativo", detalle: "Bordado en pecho y espalda. Para ventas, eventos y personal de campo.", icono: "chaleco", foto: "" },
   { codigo: "V02", categoria: "Chalecos", nombre: "Chaleco multibolsillo", detalle: "Práctico y resistente, con tu marca bien visible.", icono: "chaleco", foto: "" },
