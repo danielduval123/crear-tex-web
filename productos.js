@@ -43,8 +43,8 @@ const PRODUCTOS = [
   { codigo: "G01", categoria: "Gorras", nombre: "Gorra drill bordada", detalle: "Clásica de 6 paneles con logo bordado al frente.", icono: "gorra", fotos: ["assets/productos/g01-1-frente.jpg", "assets/productos/g01-2-lateral.jpg", "assets/productos/g01-3-posterior.jpg"] },
   { codigo: "G02", categoria: "Gorras", nombre: "Gorra trucker", detalle: "Frente bordado y malla trasera. Para cafeterías, eventos y merch.", icono: "gorra", fotos: ["assets/productos/g02-1-frente.jpg", "assets/productos/g02-2-posterior.jpg"] },
 
-  { codigo: "M01", categoria: "Merch y eventos", nombre: "Tote bag personalizada", detalle: "Bolsa de tela estampada para tu marca, ferias y regalos.", icono: "bolsa", foto: "" },
-  { codigo: "M02", categoria: "Merch y eventos", nombre: "Mandil con logo", detalle: "Para restaurantes, cafeterías y cocina.", icono: "mandil", foto: "" },
+  { codigo: "M01", categoria: "Merch y eventos", nombre: "Tote bag personalizada", detalle: "Bolsa de tela estampada para tu marca, ferias y regalos.", icono: "bolsa", foto: "assets/productos/m01-1-tote.jpg" },
+  { codigo: "M02", categoria: "Merch y eventos", nombre: "Mandil con logo", detalle: "Para restaurantes, cafeterías y cocina.", icono: "mandil", foto: "assets/productos/m02-1-mandil.jpg" },
   { codigo: "M03", categoria: "Merch y eventos", nombre: "Polos para eventos", detalle: "Estampados para lanzamientos, corridas y activaciones de marca.", icono: "polo", foto: "" },
 
   { codigo: "N01", categoria: "Navidad 2026", nombre: "Polos navideños estampados", detalle: "Colección Navideña 2026. Desde 3 unidades por diseño, entrega en 2 a 3 días. Pedidos hasta el 20 de diciembre.", icono: "polo", foto: "", navidad: true }
