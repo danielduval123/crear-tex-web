@@ -39,6 +39,7 @@ const PRODUCTOS = [
   { codigo: "K01", categoria: "Casacas", nombre: "Casaca cortavientos", detalle: "Ligera e impermeable, con logo bordado.", icono: "casaca", foto: "assets/productos/k01-1-azul.jpg" },
   { codigo: "K02", categoria: "Casacas", nombre: "Casaca polar", detalle: "Abriga sin pesar. Para temporada de frío y personal de turno.", icono: "casaca", foto: "assets/productos/k02-1-gris.jpg" },
   { codigo: "K03", categoria: "Casacas", nombre: "Casaca softshell", detalle: "Repele el viento y la lluvia ligera, con interior suave. Logo bordado en pecho.", icono: "casaca", foto: "assets/productos/k03-1-gris.jpg" },
+  { codigo: "K04", categoria: "Casacas", nombre: "Casaca acolchada", detalle: "Abrigadora, con capucha y relleno térmico. Logo bordado en pecho. Ideal para frío intenso y trabajo al aire libre.", icono: "casaca", foto: "assets/productos/k04-1-negro.jpg" },
 
   { codigo: "G01", categoria: "Gorras", nombre: "Gorra drill bordada", detalle: "Clásica de 6 paneles con logo bordado al frente.", icono: "gorra", fotos: ["assets/productos/g01-1-frente.jpg", "assets/productos/g01-2-lateral.jpg", "assets/productos/g01-3-posterior.jpg"] },
   { codigo: "G02", categoria: "Gorras", nombre: "Gorra trucker", detalle: "Frente bordado y malla trasera. Para cafeterías, eventos y merch.", icono: "gorra", fotos: ["assets/productos/g02-1-frente.jpg", "assets/productos/g02-2-posterior.jpg"] },
