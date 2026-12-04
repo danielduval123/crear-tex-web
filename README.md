@@ -1,13 +1,21 @@
-# Crear-Tex · Página web
+# Crear-Tex · creartexperu.com
 
-Página informativa de Crear-Tex: catálogo de productos por categorías, quiénes somos, cómo pedir, reseñas y botones directos a WhatsApp (sin carrito de compras).
+Sitio web estático (HTML, CSS y JavaScript) publicado con GitHub Pages en **https://creartexperu.com**.
 
-## Cómo editar
+## Cómo editar productos
 
-- **Productos y categorías:** `productos.js` (código, nombre, detalle y foto de cada prenda).
-- **Fotos reales:** guárdalas en `assets/productos/` y pon la ruta en el campo `foto` del producto. Para varias fotos usa `fotos: ["assets/productos/p01-1.jpg", "assets/productos/p01-2.jpg"]`.
-- **Textos (quiénes somos, reseñas, pasos):** `index.html`.
-- **Colores y estilos:** `styles.css` (paleta del Kit de Marca).
-- **Número de WhatsApp:** constante `WHATSAPP` en `productos.js`.
+1. Abre `productos.js` y edita el producto (nombre, descripción, `caracteristicas`, `colores`, `tallas`, `tecnicas`, `fotos`).
+   - Las fotos van en `assets/productos/` (la primera de la lista es la principal).
+   - Cada color puede tener `foto` para que al elegirlo se muestre esa imagen.
+2. Ejecuta el generador (necesita Node.js):
 
-Es un sitio estático (HTML, CSS y JS); no necesita instalar nada. Se publica con GitHub Pages desde la rama `main`.
+   ```bash
+   node tools/generar.js
+   ```
+
+   Esto vuelve a crear las tarjetas de `index.html`, una página por producto en `productos/`, `sitemap.xml`, `robots.txt` y `404.html`.
+3. Sube los cambios a `main`. GitHub Pages publica en uno o dos minutos.
+
+## Lista de cotización
+
+El botón "Mi cotización" guarda los productos, colores, cantidades y notas en el navegador del cliente y los envía por WhatsApp al número definido en `WHATSAPP` (`productos.js`). No hay pagos en la web.
