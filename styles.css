@@ -324,6 +324,17 @@ button.btn { font: inherit; font-weight: 800; cursor: pointer; }
 .notfound { background: var(--navy); padding: 6rem 0; min-height: 50vh; }
 .notfound p:not(.tag) { color: var(--muted-dark); font-size: 1.1rem; margin-bottom: 2rem; }
 
+/* Política de privacidad */
+.legal { padding: 2rem 0 5rem; background: var(--white); color: var(--navy); }
+.legal h1, .legal h2, .legal strong { color: var(--navy); }
+.legal__wrap { max-width: 760px; }
+.legal h1 { font-size: clamp(2rem, 5vw, 2.8rem); margin: 1rem 0 .3rem; }
+.legal h2 { font-size: 1.3rem; margin: 2.2rem 0 .7rem; }
+.legal p, .legal li { color: var(--muted-light); line-height: 1.7; }
+.legal__fecha { font-size: .9rem; margin-bottom: 1.6rem; }
+.legal .checklist { margin: .4rem 0 1rem; }
+.legal a { color: var(--navy); text-decoration: underline; }
+
 /* Panel "Mi cotización" */
 .cart-backdrop { position: fixed; inset: 0; z-index: 80; background: rgba(6, 16, 38, .55); opacity: 0; transition: opacity .25s; }
 .cart-backdrop.is-open { opacity: 1; }

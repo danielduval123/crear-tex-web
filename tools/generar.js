@@ -367,11 +367,65 @@ fs.writeFileSync(path.join(RAIZ, "404.html"), pagina({
 </main>`
 }));
 
+// Política de privacidad
+fs.mkdirSync(path.join(RAIZ, "privacidad"), { recursive: true });
+fs.writeFileSync(path.join(RAIZ, "privacidad", "index.html"), pagina({
+  cabeza: metas({
+    titulo: "Política de privacidad | Crear-Tex",
+    desc: "Cómo Crear-Tex usa los datos que compartes al cotizar por WhatsApp y las herramientas de medición de su sitio web.",
+    url: SITIO + "/privacidad/", imagen: SITIO + OG_IMAGEN, tipo: "website"
+  }),
+  cabecera, pie,
+  main: `<main class="legal">
+  <div class="wrap legal__wrap">
+    <nav class="crumbs" aria-label="Ruta"><a href="/">Inicio</a><span aria-hidden="true">›</span><span>Política de privacidad</span></nav>
+    <h1>Política de privacidad</h1>
+    <p class="legal__fecha">Última actualización: 5 de diciembre de 2026</p>
+
+    <p>En Crear-Tex (Inversiones y Confecciones Echevarria SAC) cuidamos los datos de quienes visitan <strong>creartexperu.com</strong> y nos piden cotizaciones. Aquí explicamos, en pocas palabras, qué datos usamos y para qué, conforme a la Ley N.° 29733, Ley de Protección de Datos Personales del Perú, y su reglamento.</p>
+
+    <h2>1. Qué datos recogemos</h2>
+    <ul class="checklist">
+      <li><strong>Lo que nos escribes por WhatsApp:</strong> tu nombre o el de tu empresa, número de teléfono, ciudad de entrega, los productos que te interesan y el logo o diseño que nos envías.</li>
+      <li><strong>Tu lista "Mi cotización":</strong> los productos, colores y cantidades que eliges se guardan solo en tu navegador. No llegan a nosotros hasta que tú pulsas "Enviar cotización por WhatsApp".</li>
+      <li><strong>Datos de navegación:</strong> páginas visitadas, tipo de dispositivo, ciudad aproximada y cómo llegaste al sitio, mediante cookies y herramientas de medición.</li>
+    </ul>
+
+    <h2>2. Para qué los usamos</h2>
+    <ul class="checklist">
+      <li>Preparar tu cotización, coordinar el diseño, la producción y el envío de tu pedido.</li>
+      <li>Responder tus consultas y darte seguimiento.</li>
+      <li>Entender qué productos y páginas interesan más, para mejorar el sitio.</li>
+      <li>Mostrar anuncios de Crear-Tex en Facebook e Instagram a personas interesadas en nuestros productos.</li>
+    </ul>
+    <p>No vendemos ni alquilamos tus datos a terceros.</p>
+
+    <h2>3. Cookies y herramientas de terceros</h2>
+    <p>Este sitio usa:</p>
+    <ul class="checklist">
+      <li><strong>Google Analytics</strong>, de Google, para medir visitas de forma estadística.</li>
+      <li><strong>Píxel de Meta</strong>, de Meta Platforms (Facebook e Instagram), para medir y mejorar nuestros anuncios.</li>
+      <li><strong>WhatsApp</strong>, de Meta Platforms, para recibir y responder tus cotizaciones.</li>
+    </ul>
+    <p>Estas empresas pueden tratar datos fuera del Perú según sus propias políticas de privacidad. Puedes borrar o bloquear las cookies desde la configuración de tu navegador, y administrar tus preferencias de anuncios en tu cuenta de Facebook o Instagram.</p>
+
+    <h2>4. Cuánto tiempo los guardamos</h2>
+    <p>Conservamos los datos de tus pedidos y conversaciones mientras sean necesarios para atenderte, cumplir con garantías y con obligaciones contables y tributarias. Después los eliminamos.</p>
+
+    <h2>5. Tus derechos</h2>
+    <p>Puedes pedirnos en cualquier momento acceder a tus datos, corregirlos, eliminarlos u oponerte a su uso. Escríbenos por <a class="js-wa" data-msg="Hola Crear-Tex, quiero hacer una consulta sobre mis datos personales." href="#">WhatsApp al 980 852 515</a> y te responderemos lo antes posible. Si no quedas conforme, puedes acudir a la Autoridad Nacional de Protección de Datos Personales del Ministerio de Justicia y Derechos Humanos.</p>
+
+    <h2>6. Cambios en esta política</h2>
+    <p>Si cambiamos esta política, publicaremos la nueva versión en esta misma página con su fecha de actualización.</p>
+  </div>
+</main>`
+}));
+
 // sitemap y robots
-const urls = [SITIO + "/"].concat(PRODUCTOS.map((p) => SITIO + urlProducto(p)));
+const urls = [SITIO + "/", SITIO + "/privacidad/"].concat(PRODUCTOS.map((p) => SITIO + urlProducto(p)));
 fs.writeFileSync(path.join(RAIZ, "sitemap.xml"),
   '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   urls.map((u) => "  <url><loc>" + u + "</loc><lastmod>" + hoy + "</lastmod></url>").join("\n") + "\n</urlset>\n");
 fs.writeFileSync(path.join(RAIZ, "robots.txt"), "User-agent: *\nAllow: /\n\nSitemap: " + SITIO + "/sitemap.xml\n");
 
-console.log("Listo: index.html, " + PRODUCTOS.length + " páginas de producto, 404.html, sitemap.xml y robots.txt");
+console.log("Listo: index.html, " + PRODUCTOS.length + " páginas de producto, 404.html, privacidad, sitemap.xml y robots.txt");
