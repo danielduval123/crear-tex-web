@@ -8,6 +8,19 @@
   const productoPorCodigo = (c) => (typeof PRODUCTOS !== "undefined" ? PRODUCTOS : []).find((p) => p.codigo === c);
   const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
+  // ---------- Medición (Google Analytics y píxel de Meta) ----------
+  function medir(ga, meta, datos) {
+    try { if (typeof window.gtag === "function") window.gtag("event", ga, datos || {}); } catch (e) { /* sin analítica */ }
+    try { if (meta && typeof window.fbq === "function") window.fbq("track", meta.evento, meta.datos || {}); } catch (e) { /* sin píxel */ }
+  }
+  // Cualquier clic a un enlace de WhatsApp (botón flotante, contacto, "Cotizar solo este producto")
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest && e.target.closest('a[href^="https://wa.me/"]');
+    if (!a) return;
+    const donde = a.classList.contains("js-wa-product") ? "producto" : a.classList.contains("wa-float") ? "boton_flotante" : "enlace";
+    medir("contacto_whatsapp", { evento: "Contact" }, { ubicacion: donde, pagina: location.pathname });
+  });
+
   // ---------- WhatsApp, menú y año ----------
   function wireWhatsApp(root) {
     $$(".js-wa", root).forEach((a) => {
@@ -205,6 +218,8 @@
       if (estado.nombre.trim()) lineas.push("Nombre / empresa: " + estado.nombre.trim());
       if (estado.ciudad.trim()) lineas.push("Ciudad de entrega: " + estado.ciudad.trim());
       lineas.push("", "Les envío mi logo por aquí.");
+      medir("generate_lead", { evento: "Lead", datos: { content_ids: estado.items.map((it) => it.codigo), num_items: totalPrendas() } },
+        { metodo: "whatsapp_cotizacion", productos: estado.items.length, prendas: totalPrendas() });
       window.open(waLink(lineas.join("\n")), "_blank", "noopener");
     });
   }
@@ -225,6 +240,8 @@
   if (prod) {
     const p = productoPorCodigo(prod.dataset.codigo) || { codigo: prod.dataset.codigo, nombre: $("h1", prod).textContent, fotos: [] };
     const fotos = (Array.isArray(p.fotos) ? p.fotos : p.foto ? [p.foto] : []).map((f) => "/" + f.replace(/^\/+/, ""));
+    medir("view_item", { evento: "ViewContent", datos: { content_ids: [p.codigo], content_name: p.nombre, content_type: "product" } },
+      { items: [{ item_id: p.codigo, item_name: p.nombre, item_category: p.categoria }] });
     const principal = $(".js-gallery-main", prod);
     const thumbs = $$(".thumb", prod);
     let actual = 0;
@@ -284,6 +301,8 @@
       if (igual) igual.cantidad += item.cantidad;
       else estado.items.push(item);
       guardar();
+      medir("add_to_cart", { evento: "AddToCart", datos: { content_ids: [p.codigo], content_name: p.nombre, content_type: "product" } },
+        { items: [{ item_id: p.codigo, item_name: p.nombre, item_variant: color || undefined, quantity: item.cantidad }] });
       avisar("<strong>Agregado:</strong> " + esc(item.cantidad + " × " + item.nombre + (color ? " (" + color + ")" : "")) +
         ' <button type="button" class="toast__btn js-cart-open-toast">Ver mi cotización</button>');
       const b = $(".js-cart-open-toast", toast);

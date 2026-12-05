@@ -262,12 +262,26 @@ function paginaProducto(p, cabecera, pie) {
   return pagina({ cabeza: metas({ titulo, desc, url, imagen, tipo: "product" }) + "\n  " + jsonLd(datos), cabecera, main, pie });
 }
 
-const ETIQUETA_GOOGLE = `<!-- Google Tag Manager -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NZNV6SMB"></script>
+// Medición: Google Analytics 4 y píxel de Meta (sin Tag Manager).
+const GA4_ID = "G-MJZ0P5Z0H3";
+const META_PIXEL_ID = "1619170212868558";
+const ETIQUETA_GOOGLE = `<!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=${GA4_ID}"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
+    gtag('config', '${GA4_ID}');
+  </script>
+  <!-- Píxel de Meta -->
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '${META_PIXEL_ID}');
+    fbq('track', 'PageView');
   </script>`;
 
 function pagina({ cabeza, cabecera, main, pie }) {
