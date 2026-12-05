@@ -262,10 +262,19 @@ function paginaProducto(p, cabecera, pie) {
   return pagina({ cabeza: metas({ titulo, desc, url, imagen, tipo: "product" }) + "\n  " + jsonLd(datos), cabecera, main, pie });
 }
 
+const ETIQUETA_GOOGLE = `<!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NZNV6SMB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>`;
+
 function pagina({ cabeza, cabecera, main, pie }) {
   return `<!doctype html>
 <html lang="es">
 <head>
+  ${ETIQUETA_GOOGLE}
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- Página generada por tools/generar.js desde productos.js. No editar a mano. -->
@@ -313,6 +322,7 @@ const usadas = CATEGORIAS.filter((c) => c === "Todos" || PRODUCTOS.some((p) => p
 const filtros = '<div class="filters" role="group" aria-label="Categorías">' + usadas.map((c, i) =>
   '<button type="button" class="filter' + (i ? "" : " is-active") + '" aria-pressed="' + (i ? "false" : "true") + '" data-cat="' + esc(c) + '">' + esc(c) + "</button>"
 ).join("") + "</div>";
+index = reemplazar(index, "GOOGLE", "  " + ETIQUETA_GOOGLE + "\n  ");
 index = reemplazar(index, "SEO", "  " + seoInicio() + "\n  ");
 index = reemplazar(index, "PRODUCTOS", filtros + '\n<div class="grid" id="product-grid">\n' + PRODUCTOS.map(tarjeta).join("\n") + "\n</div>");
 index = reemplazar(index, "CLIENTES", '<div class="clients">\n' + CLIENTES.map((c) =>
